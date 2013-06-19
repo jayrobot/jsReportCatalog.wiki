@@ -13,7 +13,7 @@ for the stored procedure parameters.
 <table>
 	<tbody>
 		<tr>
-			<th>Criteria Option Code/th>
+			<th>Criteria Option Code</th>
 			<th>sessionStorage Name</th>
 			<th>Hidden Field Name</th>
 			<th>Criteria Control ID</th>
