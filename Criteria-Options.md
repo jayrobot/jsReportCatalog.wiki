@@ -1,11 +1,6 @@
 Criteria Options
 ================
 <table>
-	<colgroup>
-		<col width="604" style="width: 453pt;" />
-		<col width="108" style="width: 81pt;" />
-		<col width="564" style="width: 423pt;" />
-	</colgroup>
 	<tbody>
 		<tr>
 			<th>Dates (old 1st digit)</th>
