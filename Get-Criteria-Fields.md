@@ -1,28 +1,17 @@
+Table of criteria values
+========================
+Criteria fields are stored in hidden fields
+of the ReportCatalogViewer page. The ReportCatalog page stores all of the
+criteria values into the sessionStorage object. The ReportCatalogViewer then
+converts the sessionStorage object members into the text property of the
+hidden fields. JSON is used to convert the values back and forth, but when
+your report reads the hidden field value, it is in text format. If necessary,
+you can use the JSON.NET library to convert into the base type, but this
+shouldn't be necessary as SQL will convert any types into the proper types
+for the stored procedure parameters.
+
 <table>
 	<tbody>
-		<tr>
-			<td>Criteria fields are stored in hidden fields
-				of the ReportCatalogViewer page. The ReportCatalog page stores all of the
-				criteria values into the sessionStorage object. The ReportCatalogViewer then
-				converts the sessionStorage object members into the text property of the
-				hidden fields. JSON is used to convert the values back and forth, but when
-				your report reads the hidden field value, it is in text format. If necessary,
-				you can use the JSON.NET library to convert into the base type, but this
-				shouldn't be necessary as SQL will convert any types into the proper types
-				for the stored procedure parameters.
-			</td>
-		</tr>
-		<tr>
-			<td>Table of criteria values</td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
 		<tr>
 			<th>Criteria Option Code/th>
 			<th>sessionStorage Name</th>
