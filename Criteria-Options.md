@@ -68,9 +68,9 @@ Criteria Options
 			<td></td>
 		</tr>
 		<tr>
-			<td>Case Filters (old 2nd digit)</td>
-			<td></td>
-			<td></td>
+			<th>Case Filters (old 2nd digit)</th>
+			<th></th>
+			<th></th>
 		</tr>
 		<tr>
 			<td>0=no case filters</td>
@@ -88,9 +88,9 @@ Criteria Options
 			<td></td>
 		</tr>
 		<tr>
-			<td>Sites (old 3rd digit)</td>
-			<td></td>
-			<td></td>
+			<th>Sites (old 3rd digit)</th>
+			<th></th>
+			<th></th>
 		</tr>
 		<tr>
 			<td>0=no sites</td>
@@ -108,9 +108,9 @@ Criteria Options
 			<td></td>
 		</tr>
 		<tr>
-			<td>By Supervisor/By Worker etc. (old 4th digit)</td>
-			<td></td>
-			<td></td>
+			<th>By Supervisor/By Worker etc. (old 4th digit)</th>
+			<th></th>
+			<th></th>
 		</tr>
 		<tr>
 			<td>0=none</td>
@@ -188,9 +188,9 @@ Criteria Options
 			<td></td>
 		</tr>
 		<tr>
-			<td>Miscellaneous (old 6th digit)</td>
-			<td></td>
-			<td></td>
+			<th>Miscellaneous (old 6th digit)</th>
+			<th></th>
+			<th></th>
 		</tr>
 		<tr>
 			<td>0=none</td>
@@ -293,9 +293,9 @@ Criteria Options
 			<td></td>
 		</tr>
 		<tr>
-			<td>Run report immediately (old 8th digit)</td>
-			<td>NOT USED YET</td>
-			<td></td>
+			<th>Run report immediately (old 8th digit)</th>
+			<th>NOT USED YET</th>
+			<th></th>
 		</tr>
 		<tr>
 			<td>0=No</td>
