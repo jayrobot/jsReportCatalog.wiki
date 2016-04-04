@@ -123,11 +123,6 @@ Criteria Options
 			<td></td>
 		</tr>
 		<tr>
-			<td>2=All/By Supervisor/By Worker</td>
-			<td>WKW</td>
-			<td></td>
-		</tr>
-		<tr>
 			<td>3=All/By FSW/ By PC1 id</td>
 			<td>WKP</td>
 			<td></td>
@@ -165,6 +160,11 @@ Criteria Options
 		<tr>
 			<td>*=All/By Worker (All types)</td>
 			<td>WKA</td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>*=All/By Supervisor/By Worker (All Types)</td>
+			<td>WKW</td>
 			<td></td>
 		</tr>
 		<tr>
